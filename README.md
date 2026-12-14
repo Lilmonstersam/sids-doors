@@ -17,9 +17,9 @@ production build: no back end, no forms that submit, no CMS.
 
 ## Scope
 
-38 routes and 51 product pages, covering the five approved navigation families plus
-brand, industry and service-area pages. All 50 indexable `/product/` URLs on the current
-live site are represented.
+30 routes and 43 product pages, covering the five approved navigation families plus
+brand, industry and service-area pages. All retained, consolidated and updated client
+products from `new-site-changes.docx` are represented.
 
 Navigation is hash-based (`#/garage-door-openers/roller-door-openers/`), so the whole
 prototype is one HTML file and any URL can be shared or bookmarked. Nothing needs a
