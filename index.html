@@ -559,6 +559,52 @@
       .range-tabs a{font-size:14px}
       .range-trail{font-size:13px}
     }
+    /* Celine's desktop menu and compact mobile header */
+    .site-header{background:transparent;border:0;backdrop-filter:none;padding:14px 0;pointer-events:none}
+    .header-main{display:flex;justify-content:space-between;gap:16px;min-height:65px}
+    .header-main>*{pointer-events:auto}
+    .header-main .brand,.header-main .main-nav,.header-actions{background:#fff}
+    .header-main .brand{display:flex;align-items:center;min-height:65px;padding:10px 20px;border-radius:4px 0 0 4px}
+    .header-main .brand img{width:130px;height:45px;object-fit:contain}
+    .header-main .main-nav{min-height:65px;margin-left:-16px;padding:0 16px;gap:clamp(4px,1vw,24px);border-radius:0 4px 4px 0}
+    .header-main .main-nav>.nav-item>a,.header-main .nav-drop a,.header-actions .phone-link{font:600 clamp(14px,1.1vw,16px)/1.2 var(--display);color:var(--green);padding:9px 10px;border:0}
+    .header-main .main-nav>.no-drop>a,.header-main .main-nav>.nav-item:hover>a,.header-main .main-nav a:is(:focus-visible,.active,:hover){color:var(--tan)}
+    .header-main .nav-item:not(.no-drop)>a:after{opacity:1;border-width:0 1.5px 1.5px 0}
+    .header-main .nav-drop{padding:8px;border:0;background:var(--soft);border-radius:4px;box-shadow:0 10px 24px #2222}
+    .header-main .nav-drop a:hover{background:#fff}
+    .header-actions{padding:0 12px;border-radius:4px;min-height:46px;white-space:nowrap}
+    .header-actions .quote-badge{background:white;color:var(--green);border:0;border-radius:4px;font:600 16px var(--display);min-height:46px;padding:0 20px 0 8px}
+    .header-actions .quote-count{top:13px;right:-6px;background:var(--green);color:white}
+    .header-actions a:hover{color:var(--tan)}
+    @media(min-width:1051px){
+      .header-main{width:min(calc(100% - 48px),1344px)}
+      .header-main .main-nav{margin-right:auto}
+      .site-header:has(+ main .hp-hero){margin-bottom:-93px}
+      .hp-hero .hp-hero-inner{padding-top:calc(93px + clamp(52px,7dvh,96px))}
+      .header-main .brand,.header-main .main-nav,.header-actions{box-shadow:0 6px 14px -10px #23232055}
+    }
+    @media(min-width:1051px) and (max-width:1340px){
+      .header-actions .phone-link{display:none}
+      .header-main .main-nav{gap:2px;padding:0 8px}
+      .header-main .main-nav>.nav-item>a{padding-inline:7px}
+    }
+    @media(max-width:1050px){
+      .site-header{padding:0;background:#2b2b28}
+      .header-main{min-height:64px;gap:6px}
+      .header-main .brand{min-height:0;padding:4px 8px;border-radius:4px}
+      .header-main .brand img{width:clamp(92px,30vw,130px);height:38px}
+      .header-actions .phone-link{display:none}
+      .header-actions{background:transparent;gap:12px;padding:0;box-shadow:none}
+      .header-actions .quote-badge{font-size:14px;min-height:38px;padding-right:28px}
+      .header-actions .quote-count{right:4px;top:9px}
+      .header-actions .menu-toggle{display:grid;place-items:center;background:transparent;border:0;color:white;border-radius:4px;width:40px}
+      .header-main .main-nav{display:none;position:absolute;inset:64px 0 auto;margin:0;padding:12px 20px 24px;max-height:calc(100dvh - 64px);min-height:0;overflow-y:auto;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;border-radius:0}
+      .header-main .main-nav.open{display:flex}
+      .header-main .nav-item{display:block}
+      .header-main .main-nav>.nav-item>a{display:flex;justify-content:space-between;padding:14px 8px;font-size:16px}
+      .header-main .nav-drop{position:static;visibility:visible;opacity:1;transform:none;box-shadow:none;min-width:0;padding:4px 12px}
+      .header-main .nav-drop a{font-size:14px;padding:12px 8px}
+    }
   </style>
 </head>
 <body>
@@ -693,8 +739,8 @@
       {label:'Zone 8 (21–25 km)',cols:[['Closeburn','Samford Valley']]}
     ];
     const renderZoneCols=z=>z.cols.map(col=>`<ul>${col.map(s=>`<li>${s}</li>`).join('')}</ul>`).join('');
-    function home(){document.title="Sid's Doors | Garage doors, openers and gates in Brisbane";return `<div class="hp reveal">
-      <section class="hp-hero"><img class="hp-hero-bg" src="${A}homepage/hero-queenslander-1920.jpg" alt="Brisbane Queenslander home with a white sectional garage door at sunset" fetchpriority="high"><div class="hp-hero-inner"><h1>Garage Door &amp; Opener Specialists in Brisbane since 1979</h1><p>Professional, personal and punctual service from a fully licensed and insured team. Supply &amp; install, upgrades, servicing, repairs and replacements across South East Queensland.</p><div class="hp-hero-actions"><a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a><a class="btn btn-outline" href="tel:0733524418">Call (07) 3352 4418</a></div><p class="hp-hero-meta">Ask about combo deals on new Garage Doors &amp; Openers, part upgrades, and Gate Openers with accessories.</p></div></section>
+    function home(){document.title="Sid's Doors | Garage doors, openers and gates in Brisbane";return `<div class="hp">
+      <section class="hp-hero"><img class="hp-hero-bg" src="${A}homepage/hero-queenslander-1920.jpg" alt="Brisbane Queenslander home with a white sectional garage door at sunset" fetchpriority="high"><div class="hp-hero-inner"><h1>Garage Door &amp; Opener Specialists in Brisbane since 1979</h1><p>Professional, personal and punctual service from a fully licensed and insured team. Supply &amp; install, upgrades, servicing, repairs and replacements across South East Queensland.</p><div class="hp-hero-actions"><a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a><a class="btn btn-outline" href="tel:0733524418">Call (07) 3352 4418</a></div></div></section>
 
       <section class="hp-solutions-band"><img class="hp-sol-bg" src="${A}homepage/solutions-bg-1920.jpg" alt="" aria-hidden="true" loading="lazy"><div class="wrap hp-solutions"><div class="hp-solutions-aside"><p class="hp-eyebrow">What we do</p><h2 class="hp-h2">Complete door and gate solutions</h2><p class="hp-sub">From new installations and automation through to repairs and ongoing servicing, we cover residential, commercial and industrial properties.</p><a class="btn btn-primary" href="#/garage-door-openers/">Learn more ${arrow()}</a></div><div class="hp-sol-list">${hpSolutions.map(([route,title,desc,pic])=>`<a class="hp-row" href="#${route}"><div><h3>${title}</h3><p>${desc}</p><span class="hp-link">Explore ${arrow()}</span></div><img class="hp-row-img" src="${A+pic}" alt="${title}" loading="lazy"></a>`).join('')}</div></div></section>
 
