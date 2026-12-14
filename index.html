@@ -32,145 +32,216 @@
     @media(max-width:1050px){.header-main{grid-template-columns:165px 1fr auto}.main-nav>a{padding-inline:7px;font-size:11px}.phone-link{display:none}.footer-top{grid-template-columns:1.2fr repeat(2,1fr)}}
     @media(max-width:840px){.service-bar .wrap{justify-content:center}.service-links{display:none}.header-main{min-height:70px;grid-template-columns:1fr auto}.brand img{width:145px}.main-nav{position:absolute;inset:70px 0 auto;min-height:calc(100vh - 104px);display:none;align-items:stretch;justify-content:flex-start;flex-direction:column;padding:23px 20px;background:#fff;overflow-y:auto}.main-nav.open{display:flex}.main-nav>a{padding:15px 7px;border-bottom:1px solid var(--line);font-family:var(--display);font-size:20px}.header-actions .phone-link{display:none}.menu-toggle{display:grid;place-items:center}.home-hero{min-height:650px}.finder,.split,.intro-grid,.contact-grid,.product-layout,.cart-layout,.page-hero-grid{grid-template-columns:1fr}.page-hero-copy{min-height:420px;padding-right:0}.page-hero-media img{min-height:330px}.category-grid,.card-grid{grid-template-columns:1fr 1fr}.category-card.wide{grid-column:span 1}.trust-grid{grid-template-columns:1fr 1fr}.trust-grid h2{padding:42px}.brand-ribbon .wrap{grid-template-columns:repeat(3,1fr)}.brand-ribbon>div>strong{grid-column:1/-1;padding:21px;text-align:center}.product-image{position:relative;top:0}.footer-top{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}.subnav{top:70px}}
     @media(max-width:560px){.wrap{width:min(calc(100% - 28px),var(--max))}h1{font-size:45px}h2{font-size:38px}.home-hero{min-height:610px}.home-hero-content{padding:80px 0 45px}.home-hero-bg{object-position:63% center}.hero-actions .btn{width:100%}.hero-note{margin-top:44px!important}.brand-ribbon .wrap,.category-grid,.card-grid,.manual-list,.trust-grid,.quote-steps{grid-template-columns:1fr}.brand-cell{border-top:1px solid var(--line);border-left:0}.section{padding:70px 0}.finder{gap:34px}.finder-visual{min-height:350px}.category-card{min-height:350px}.section-head{align-items:start;flex-direction:column}.trust-grid h2{padding:45px 0}.trust-item{border-top:1px solid rgba(255,255,255,.15);border-left:0}.page-hero-copy{min-height:380px;padding-block:54px}.page-hero-media img{min-height:280px}.contact-grid{gap:40px}.form-grid{grid-template-columns:1fr}label.full,.full{grid-column:auto}form{padding:23px}.cart-item{grid-template-columns:65px 1fr}.cart-item img{width:65px;height:60px}.cart-actions{grid-column:1/-1;justify-content:flex-end}.cta-band .wrap{min-height:300px;align-items:flex-start;flex-direction:column;justify-content:center}.footer-top{grid-template-columns:1fr}.footer-brand{grid-column:auto}.footer-bottom{flex-direction:column}.quote-step{padding:10px}}
-    /* ================= Homepage (Figma mockup) ================= */
-    .hp{--hp-line:rgba(11,25,28,.12)}
+    /* ================= Homepage (Figma Client Revisions 1 layout) ================= */
+    .hp{--hp-line:rgba(43,43,40,.12)}
     .hp section{position:relative}
-    .hp-eyebrow{display:flex;align-items:center;gap:11px;margin:0 0 18px;color:var(--green);font-size:13px;font-weight:700;letter-spacing:.01em}
-    .hp-eyebrow:before{content:"";width:12px;height:12px;border-radius:50%;border:3px solid var(--green)}
-    .hp-h2{margin:0 0 18px;font-size:clamp(30px,3.4vw,48px);font-weight:500;letter-spacing:-.03em;line-height:1.12}
-    .hp-sub{max-width:860px;margin:0;color:var(--muted);font-size:17px;line-height:1.65}
+    .hp-eyebrow{display:block;margin:0 0 16px;color:var(--tan);font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0}
+    .hp-h2{margin:0 0 18px;font-family:var(--display);font-size:clamp(30px,3.4vw,48px);font-weight:600;letter-spacing:-.02em;line-height:1.15;color:var(--ink)}
+    .hp-sub{max-width:860px;margin:0;color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.55}
     .hp-sec{padding:96px 0}
     .hp-sec-sand{background:var(--sand)}
     .hp-sec-soft{background:var(--soft)}
     .hp-sec-dark{background:var(--ink);color:#fff}
-    .hp-sec-dark .hp-eyebrow{color:var(--accent)}.hp-sec-dark .hp-eyebrow:before{border-color:var(--accent)}
-    .hp-sec-dark .hp-sub{color:#c3cbc7}
+    .hp-sec-dark .hp-eyebrow{color:var(--lime)}
+    .hp-sec-dark .hp-h2{color:#fff}
+    .hp-sec-dark .hp-sub{color:#c4c8c3}
     .hp-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:46px}
     .hp-head-copy{max-width:860px}
 
-    /* Hero */
-    .hp-hero{min-height:min(88vh,780px);display:grid;place-items:center;overflow:hidden;background:var(--ink);color:#fff;text-align:center}
-    .hp-hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
-    .hp-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,25,28,.78),rgba(11,25,28,.42) 42%,rgba(11,25,28,.88))}
-    .hp-hero-inner{position:relative;z-index:2;width:min(calc(100% - 40px),920px);padding:150px 0 110px}
-    .hp-hero h1{margin:0 0 22px;font-size:clamp(38px,5.2vw,68px);font-weight:500;letter-spacing:-.035em;line-height:1.07}
-    .hp-hero p{max-width:640px;margin:0 auto 34px;color:#dbe3df;font-size:18px;line-height:1.6}
-    .hp-hero-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-    .hp-hero-meta{margin:56px 0 0!important;color:#9fb0a7!important;font-size:12px!important;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    /* Section 1: Hero */
+    .hp-hero{min-height:min(92dvh,880px);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;overflow:clip;background:var(--ink);color:#fff;text-align:center}
+    .hp-hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 72%}
+    .hp-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,43,40,.68) 0%,rgba(43,43,40,.54) 48%,rgba(43,43,40,.22) 82%,rgba(43,43,40,.42) 100%)}
+    .hp-hero-inner{position:relative;z-index:2;width:min(calc(100% - 40px),940px);padding:clamp(52px,7dvh,96px) 0 clamp(240px,30dvh,360px)}
+    .hp-hero h1{margin:0 0 22px;font-family:var(--display);font-size:clamp(36px,5vw,72px);font-weight:700;letter-spacing:-.02em;line-height:1.08;color:#fff}
+    .hp-hero p{max-width:660px;margin:0 auto 28px;color:var(--soft);font-family:var(--sans);font-size:17px;line-height:1.5}
+    .hp-hero-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+    .hp-hero-meta{margin:26px 0 0!important;color:#f6f7f5!important;font-size:12px!important;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.65)}
 
-    /* Trusted brands */
-    .hp-brands{padding:52px 0;border-bottom:1px solid var(--hp-line);background:#fff}
-    .hp-brands h2{margin:0 0 26px;font-size:15px;font-weight:700;letter-spacing:.01em}
-    .hp-brand-row{display:flex;gap:16px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-    .hp-brand-track{display:flex;gap:16px;animation:hp-marquee 34s linear infinite}
+    /* Section 2: Complete Door & Gate Solutions over full-bleed photo */
+    .hp-solutions-band{overflow:clip;background:var(--soft);padding:96px 0}
+    .hp-sol-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+    .hp-solutions-band:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(246,247,245,.92) 0%,rgba(246,247,245,.78) 44%,rgba(246,247,245,.34) 100%)}
+    .hp-solutions-band .wrap{position:relative;z-index:2}
+    .hp-solutions{display:grid;grid-template-columns:minmax(0,438px) minmax(0,651px);justify-content:space-between;gap:48px;align-items:start}
+    .hp-solutions-aside{position:sticky;top:130px}
+    .hp-solutions-aside .hp-h2{color:var(--ink)}
+    .hp-solutions-aside .hp-sub{color:#454d4b;margin-bottom:28px}
+    .hp-sol-list{display:grid;gap:24px}
+    .hp-row{display:grid;grid-template-columns:1fr 148px;gap:24px;align-items:center;padding:22px;border:0;border-radius:var(--btn-radius);background:#fff;box-shadow:0 8px 28px rgba(43,43,40,.08);transition:transform .2s,box-shadow .2s}
+    .hp-row:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(43,43,40,.14)}
+    .hp-row h3{margin:0 0 8px;font-family:var(--sans);font-size:18px;font-weight:700;line-height:1.35;letter-spacing:0;color:var(--ink)}
+    .hp-row p{margin:0 0 12px;color:var(--body);font-size:15px;line-height:1.45}
+    .hp-row-img{width:148px;height:112px;object-fit:cover;border-radius:var(--btn-radius);background:var(--soft)}
+    .hp-link{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-family:var(--sans);font-size:15px;font-weight:600}
+    .hp-row:hover .hp-link{gap:12px;color:var(--green-dark)}
+
+    /* Section 3: Testimonials Carousel */
+    .hp-testi-sec{background:#fff;padding:0 0 48px}
+    .hp-testi-band{background:var(--soft);padding:96px 0;overflow:clip}
+    .hp-testi-layout{display:grid;grid-template-columns:minmax(0,410px) minmax(0,1fr);gap:clamp(40px,6vw,120px);align-items:center}
+    .hp-testi-aside .hp-sub{margin-bottom:28px}
+    .hp-testi-stage{min-width:0}
+    .hp-testi-viewport{overflow:hidden;border-radius:var(--btn-radius)}
+    .hp-testi-track{display:flex;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+    .hp-testi-slide{flex:0 0 100%;min-width:0}
+    .hp-quote{margin:0;padding:clamp(28px,3.2vw,48px);border-radius:var(--btn-radius);background:#fff;color:var(--ink);display:flex;flex-direction:column;gap:28px}
+    .hp-quote-mark{display:block;font-size:56px;line-height:.65;color:var(--tan)}
+    .hp-quote blockquote{margin:0;font-family:var(--display);font-size:clamp(20px,2vw,28px);font-weight:500;line-height:1.42;letter-spacing:-.015em;color:var(--display-ink)}
+    .hp-quote-by{display:flex;align-items:center;gap:14px}
+    .hp-avatar{flex:0 0 auto;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--sand);color:var(--green);font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.04em}
+    .hp-quote-by strong{display:block;font-family:var(--sans);font-size:16px;font-weight:700;color:var(--display-ink)}
+    .hp-quote-by span{color:var(--muted);font-size:14px}
+    .hp-testi-nav{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-top:24px}
+    .hp-testi-count{margin-right:auto;color:var(--muted);font-family:var(--sans);font-size:13px;font-weight:600}
+    .hp-testi-btn{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:18px;cursor:pointer;transition:background .18s}
+    .hp-testi-btn:hover{background:var(--green)}
+    .hp-testi-btn:focus-visible{outline:2px solid var(--tan);outline-offset:2px}
+
+    /* Section 4: Photo + Text 3-column grid */
+    .hp-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+    @media(max-width:1150px){.hp-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    .hp-card{position:relative;display:flex;flex-direction:column;padding:36px 36px 92px;border:0;border-radius:var(--btn-radius);background:var(--soft);overflow:clip;transition:transform .2s,box-shadow .2s}
+    .hp-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .hp-card img{width:100%;aspect-ratio:352/277;object-fit:cover;border-radius:var(--btn-radius);margin-bottom:24px}
+    .hp-card h3{margin:0 0 12px;font-family:var(--display);font-size:28px;font-weight:500;letter-spacing:-.01em;line-height:1.28;color:var(--display-ink)}
+    .hp-card p{margin:0;color:var(--body);font-family:var(--display);font-size:17px;line-height:1.45}
+    .hp-card-go{position:absolute;right:0;bottom:0;width:66px;height:66px;display:grid;place-items:center;border:8px solid #fff;border-radius:var(--btn-radius) 0 0 0;background:var(--green);color:#fff;font-size:20px;transition:background .18s}
+    .hp-card:hover .hp-card-go{background:var(--tan)}
+
+    /* Section 5: Experience band */
+    .hp-exp{display:grid;grid-template-columns:180px minmax(0,1fr);gap:clamp(32px,6vw,129px);align-items:start}
+    .hp-exp-label{color:var(--muted);font-family:var(--sans);font-size:16px;line-height:1.5}
+    .hp-exp-body{max-width:1107px}
+    .hp-exp-body h2{margin:0 0 24px;font-family:var(--display);font-size:clamp(32px,3.8vw,56px);font-weight:600;letter-spacing:-.02em;line-height:1.1;color:var(--ink)}
+    .hp-exp-body p{margin:0 0 18px;color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.7;max-width:960px}
+    .hp-exp-body p.hp-strong{color:var(--display-ink);font-size:18px;font-weight:600}
+    .hp-exp-gallery{display:grid;grid-template-columns:390fr 392fr 293fr;gap:16px;margin:40px 0 0;max-width:1107px}
+    .hp-exp-gallery img{width:100%;height:360px;object-fit:cover;border-radius:var(--btn-radius);background:var(--soft)}
+
+    /* Section 6: Service & Support glass boxes */
+    .hp-boxes{display:grid;gap:24px}
+    .hp-boxes-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .hp-glass-box{padding:32px;border:1px solid rgba(255,255,255,.12);border-radius:var(--btn-radius);background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+    .hp-glass-box h3{margin:0 0 12px;font-family:var(--display);font-size:20px;font-weight:600;letter-spacing:0;color:#fff}
+    .hp-glass-box p{margin:0;color:#c4c8c3;font-size:14.5px;line-height:1.6}
+    .hp-boxes-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:28px;margin-top:44px}
+    .hp-boxes-cta span{color:#f6f7f5;font-size:17px}
+    .hp-boxes-cta .hp-link{color:var(--lime);font-size:17px}
+    .hp-boxes-cta .hp-link:hover{color:#fff}
+
+    /* Section 7: Service area + Zone selector */
+    .hp-area{display:grid;grid-template-columns:minmax(0,550fr) minmax(0,744fr);gap:clamp(32px,4vw,56px);align-items:start}
+    .hp-area-head{padding-bottom:28px;margin-bottom:24px;border-bottom:1px solid rgba(158,155,151,.45)}
+    .hp-zone-prompt{margin:0;color:var(--muted);font-size:16px;line-height:1.5}
+    .hp-zone-select-wrap{position:relative;display:inline-flex;align-items:center;width:min(100%,380px);margin:18px 0 24px}
+    .hp-zone-select{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:none;width:100%;height:46px;padding:0 54px 0 14px;border:1px solid var(--green);border-radius:4px;background-color:#fff;color:var(--ink);font-family:var(--sans);font-size:16px;font-weight:400;line-height:44px;cursor:pointer;transition:border-color .15s}
+    .hp-zone-select::picker-icon{display:none}
+    .hp-zone-select::-ms-expand{display:none}
+    .hp-zone-select:focus{outline:none;border-color:var(--tan)}
+    .hp-zone-chevron{pointer-events:none;position:absolute;right:0;top:0;bottom:0;width:46px;display:grid;place-items:center;border-radius:0 4px 4px 0;background:var(--green);color:#fff;transition:background .15s}
+    .hp-zone-select:focus+.hp-zone-chevron{background:var(--tan)}
+    .hp-zone-suburbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px 28px;margin:0 0 24px}
+    .hp-zone-suburbs ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.4}
+    .hp-area-photo{display:block;overflow:clip;border-radius:var(--btn-radius);background:var(--soft)}
+    .hp-area-photo img{width:100%;aspect-ratio:744/524;object-fit:cover}
+
+    /* Section 8: Process 5-step grid */
+    .hp-process-sec{padding:96px 0 72px}
+    .hp-process-head{padding-bottom:36px;border-bottom:1px solid rgba(140,107,62,.28)}
+    .hp-process-head .hp-h2{margin-bottom:0}
+    .hp-process-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+    .hp-process-step{padding:36px 24px 0 0}
+    .hp-box-num{display:block;margin-bottom:14px;color:var(--ink);font-family:var(--display);font-size:20px;font-weight:700;letter-spacing:-.01em}
+    .hp-process-step h3{margin:0 0 10px;font-family:var(--sans);font-size:18px;font-weight:700;letter-spacing:0;color:var(--ink)}
+    .hp-process-step p{margin:0;color:var(--body);font-size:14px;line-height:1.55}
+
+    /* Section 9: Trusted Brands Marquee */
+    .hp-brands{padding:48px 0 72px;background:var(--soft)}
+    .hp-brands h2{margin:0 0 24px;font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:0;color:var(--tan)}
+    .hp-brand-row{display:flex;gap:20px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+    .hp-brand-track{display:flex;gap:20px;width:max-content;animation:hp-marquee 34s linear infinite}
     .hp-brands:hover .hp-brand-track{animation-play-state:paused}
     @keyframes hp-marquee{to{transform:translateX(-50%)}}
-    .hp-brand{flex:0 0 188px;height:81px;display:grid;place-items:center;padding:16px;border:1px solid var(--hp-line);border-radius:10px;background:var(--soft);color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-    .hp-brand img{max-width:100%;max-height:40px;object-fit:contain;filter:grayscale(1);opacity:.7;transition:.2s}
+    .hp-brand{flex:0 0 188px;height:81px;display:grid;place-items:center;padding:16px;border:1px solid var(--line);border-radius:var(--btn-radius);background:#fff;color:var(--muted);font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+    .hp-brand img{max-width:100%;max-height:44px;object-fit:contain;filter:grayscale(1);opacity:.78;transition:filter .2s,opacity .2s}
     .hp-brand:hover img{filter:none;opacity:1}
 
-    /* Solutions list (Text + Photo rows) */
-    .hp-solutions{display:grid;grid-template-columns:438px 1fr;gap:100px;align-items:start}
-    .hp-solutions-aside{position:sticky;top:130px}
-    .hp-row{display:grid;grid-template-columns:1fr 168px;gap:32px;align-items:center;padding:26px 0;border-top:1px solid var(--hp-line);transition:.2s}
-    .hp-row:last-child{border-bottom:1px solid var(--hp-line)}
-    .hp-row:hover{padding-left:8px}
-    .hp-row h3{margin:0 0 8px;font-size:21px;font-weight:600;letter-spacing:-.01em}
-    .hp-row p{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.6}
-    .hp-row-img{width:168px;height:118px;object-fit:cover;border-radius:10px;background:var(--soft)}
-    .hp-link{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:14px;font-weight:700}
-    .hp-row:hover .hp-link{gap:13px}
+    /* Section 10: CTA Banner */
+    .hp-cta{position:relative;overflow:clip;background:var(--ink);color:#fff}
+    .hp-cta-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+    .hp-cta:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,28,22,.82) 0%,rgba(18,28,22,.62) 55%,rgba(18,28,22,.34) 100%)}
+    .hp-cta .wrap{position:relative;z-index:2;padding:100px 0;text-align:left}
+    .hp-cta h2{margin:0 0 16px;font-family:var(--display);font-size:clamp(30px,3.6vw,48px);font-weight:700;letter-spacing:-.02em;color:#fff}
+    .hp-cta p{max-width:620px;margin:0;color:var(--soft);font-family:var(--sans);font-size:17px;line-height:1.55}
+    .hp-cta-actions{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 24px}
+    .hp-cta-actions .btn-primary{background:#fff;border-color:#fff;color:var(--green)}
+    .hp-cta-actions .btn-primary:hover{background:var(--sand);border-color:var(--sand);color:var(--green-dark)}
+    .hp-cta-note{margin:0!important;color:#fff!important;font-family:var(--sans);font-size:15px!important;font-weight:500}
+    .hp-cta-note a{color:var(--lime);font-weight:700}
 
-    /* Experience band */
-    .hp-exp{display:grid;grid-template-columns:230px 1fr;gap:80px;align-items:start}
-    .hp-exp-label{color:var(--muted);font-size:15px;line-height:1.5}
-    .hp-exp-body{max-width:1080px}
-    .hp-exp-body h2{margin:0 0 26px;font-size:clamp(30px,3.6vw,52px);font-weight:500;letter-spacing:-.03em;line-height:1.1}
-    .hp-exp-body p{margin:0 0 18px;color:#4d5754;font-size:16px;line-height:1.75;max-width:960px}
-    .hp-exp-body p.hp-strong{color:var(--ink);font-size:18px;font-weight:600}
-    .hp-exp-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
-    .hp-exp-gallery img{width:100%;aspect-ratio:.79;object-fit:cover;border-radius:12px}
+    /* Section 11: FAQ */
+    .hp-faq{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(40px,7vw,140px);align-items:start}
+    .hp-contact-lines{display:grid;gap:16px;margin-top:28px}
+    .hp-contact-lines a{display:inline-flex;align-items:center;gap:12px;color:var(--green);font-family:var(--sans);font-size:17px;font-weight:600}
+    .hp-contact-lines a:hover{color:var(--green-dark)}
+    .hp-faq-list details{border:0;border-radius:var(--btn-radius);background:var(--sand);margin-bottom:18px;overflow:clip}
+    .hp-faq-list summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px 16px 24px;font-family:var(--sans);font-size:19px;font-weight:500;letter-spacing:-.01em;color:var(--display-ink);cursor:pointer;list-style:none}
+    .hp-faq-list summary::-webkit-details-marker{display:none}
+    .hp-faq-list summary:after{content:"+";flex:0 0 46px;width:46px;height:46px;display:grid;place-items:center;border-radius:4px;background:var(--green);color:#f6f7f5;font-family:var(--sans);font-size:22px;font-weight:400;line-height:1}
+    .hp-faq-list details[open] summary:after{content:"−"}
+    .hp-faq-list details p{margin:0;padding:0 72px 24px 24px;max-width:none;color:var(--body);font-size:16.5px;line-height:1.55}
+    .hp-faq-list details::details-content{interpolate-size:allow-keywords;overflow:clip;contain:layout}
+    .hp-faq-list details:not([open])::details-content{block-size:0}
+    @media(prefers-reduced-motion:no-preference){
+      .hp-faq-list details::details-content{transition:block-size .28s ease-in-out,content-visibility .28s ease-in-out;transition-behavior:allow-discrete}
+    }
 
-    /* Photo + Text cards */
-    .hp-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-    .hp-card{position:relative;display:flex;flex-direction:column;padding:22px 22px 76px;border:1px solid var(--hp-line);border-radius:16px;background:#fff;transition:.2s}
-    .hp-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(11,25,28,.1)}
-    .hp-card img{width:100%;aspect-ratio:1.27;object-fit:cover;border-radius:10px;margin-bottom:22px}
-    .hp-card h3{margin:0 0 12px;font-size:24px;font-weight:500;letter-spacing:-.02em}
-    .hp-card p{margin:0;color:var(--muted);font-size:15px;line-height:1.62}
-    .hp-card-go{position:absolute;right:22px;bottom:22px;width:50px;height:50px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:#fff;font-size:17px;transition:.2s}
-    .hp-card:hover .hp-card-go{background:var(--ink);transform:translateX(3px)}
-
-    /* Text boxes */
-    .hp-boxes{display:grid;gap:24px}
-    .hp-boxes-4{grid-template-columns:repeat(4,1fr)}
-    .hp-boxes-5{grid-template-columns:repeat(5,1fr)}
-    .hp-box{padding:24px 0 0;border-top:2px solid var(--ink)}
-    .hp-sec-dark .hp-box{border-top-color:var(--accent)}
-    .hp-box-num{display:block;margin-bottom:14px;color:var(--green);font-size:26px;font-weight:600;letter-spacing:-.02em}
-    .hp-sec-dark .hp-box-num{color:var(--accent)}
-    .hp-box h3{margin:0 0 10px;font-size:18px;font-weight:600}
-    .hp-box p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.65}
-    .hp-sec-dark .hp-box p{color:#b9c4bf}
-    .hp-boxes-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px;margin-top:46px}
-    .hp-boxes-cta span{color:var(--muted);font-size:15px}
-
-    /* Service area */
-    .hp-area{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-    .hp-suburbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 24px;margin:28px 0}
-    .hp-suburbs ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;color:#4d5754;font-size:15px}
-    .hp-suburbs strong{display:block;margin-bottom:7px;font-size:15px}
-    .hp-area-map{width:100%;aspect-ratio:1.66;object-fit:cover;border-radius:16px;background:var(--soft)}
-
-    /* CTA banner */
-    .hp-cta{position:relative;overflow:hidden;background:var(--ink);color:#fff}
-    .hp-cta-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
-    .hp-cta .wrap{position:relative;z-index:2;padding:110px 20px;text-align:center}
-    .hp-cta h2{margin:0 0 16px;font-size:clamp(30px,3.6vw,50px);font-weight:500;letter-spacing:-.03em}
-    .hp-cta p{max-width:620px;margin:0 auto 30px;color:#cfd9d4;font-size:17px}
-    .hp-cta-note{margin-top:26px!important;color:#9fb0a7!important;font-size:14px!important}
-    .hp-cta-note a{color:var(--accent);font-weight:700}
-
-    /* Testimonial */
-    .hp-testi{display:grid;grid-template-columns:420px 1fr;gap:72px;align-items:center}
-    .hp-quote{padding:40px;border-radius:18px;background:var(--green);color:#fff}
-    .hp-quote-mark{display:block;margin-bottom:20px;font-size:56px;line-height:.7;color:var(--accent)}
-    .hp-quote blockquote{margin:0 0 32px;font-size:clamp(19px,1.8vw,25px);line-height:1.5;letter-spacing:-.015em}
-    .hp-quote-by{display:flex;align-items:center;gap:16px}
-    .hp-quote-by img{width:56px;height:56px;border-radius:50%;object-fit:cover}
-    .hp-quote-by strong{display:block;font-size:16px}
-    .hp-quote-by span{color:#c7d6c9;font-size:14px}
-
-    /* FAQ */
-    .hp-faq{display:grid;grid-template-columns:440px 1fr;gap:80px;align-items:start}
-    .hp-contact-lines{display:grid;gap:12px;margin-top:26px;padding:20px;border-radius:12px;background:var(--soft)}
-    .hp-contact-lines a{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:600}
-    .hp-contact-lines a:hover{color:var(--green)}
-    .hp-faq-list details{border:1px solid var(--hp-line);border-radius:12px;background:#fff;margin-bottom:12px}
-    .hp-faq-list summary{padding:22px 24px;font-family:inherit;font-size:17px;font-weight:600;letter-spacing:-.01em}
-    .hp-faq-list summary:after{font-size:22px}
-    .hp-faq-list details p{margin:-6px 24px 22px;max-width:none}
+    /* Floating Need Help Widget */
+    .hp-help{position:fixed;right:24px;bottom:24px;z-index:45}
+    .hp-help [hidden]{display:none!important}
+    .hp-help-toggle{height:54px;display:inline-flex;align-items:center;gap:12px;padding:0 24px;border:0;border-radius:4px;background:var(--green);color:#f6f7f5;font-family:var(--sans);font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 12px 30px rgba(20,30,24,.24);transition:background .18s}
+    .hp-help-toggle:hover{background:var(--green-dark)}
+    .hp-help-card{position:relative;width:min(calc(100vw - 32px),352px);padding:34px 28px 28px;border-radius:var(--btn-radius);background:var(--green);color:#f6f7f5;text-align:center;box-shadow:0 20px 48px rgba(20,30,24,.32)}
+    .hp-help-close{position:absolute;top:-16px;right:18px;width:42px;height:42px;display:grid;place-items:center;border:4px solid #fff;border-radius:4px;background:var(--green);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+    .hp-help-close:hover{background:var(--green-dark)}
+    .hp-help-card h3{margin:0 0 16px;color:#fff;font-family:var(--sans);font-size:18px;font-weight:700;letter-spacing:0}
+    .hp-help-links{display:grid;gap:8px;margin-bottom:22px}
+    .hp-help-links a{color:#f6f7f5;font-family:var(--sans);font-size:16px;font-weight:600}
+    .hp-help-links a:hover{color:var(--lime)}
+    .hp-help-card .btn{width:100%;background:#fff;border-color:#fff;color:var(--green)}
+    .hp-help-card .btn:hover{background:var(--sand);border-color:var(--sand);color:var(--green-dark)}
 
     @media(max-width:1050px){
-      .hp-solutions{grid-template-columns:1fr;gap:44px}.hp-solutions-aside{position:static}
-      .hp-exp{grid-template-columns:1fr;gap:26px}
-      .hp-testi,.hp-faq{grid-template-columns:1fr;gap:38px}
-      .hp-boxes-5{grid-template-columns:repeat(3,1fr)}
+      .hp-solutions{grid-template-columns:1fr;gap:40px}.hp-solutions-aside{position:static}
+      .hp-solutions-band:after{background:linear-gradient(180deg,rgba(246,247,245,.94) 0%,rgba(246,247,245,.78) 55%,rgba(246,247,245,.62) 100%)}
+      .hp-testi-layout,.hp-faq{grid-template-columns:1fr;gap:38px}
+      .hp-exp{grid-template-columns:1fr;gap:24px}
+      .hp-process-grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:32px}
     }
     @media(max-width:840px){
-      .hp-sec{padding:70px 0}
+      .hp-sec,.hp-solutions-band,.hp-testi-band{padding:70px 0}
+      .hp-process-sec{padding:70px 0 48px}
       .hp-head{flex-direction:column;align-items:flex-start;gap:22px}
       .hp-cards{grid-template-columns:1fr 1fr}
+      .hp-card{padding:24px 24px 82px}.hp-card-go{width:56px;height:56px}
       .hp-boxes-4{grid-template-columns:1fr 1fr}
       .hp-area{grid-template-columns:1fr;gap:36px}
+      .hp-exp-gallery img{height:240px}
     }
     @media(max-width:560px){
-      .hp-hero-inner{padding:110px 0 70px}.hp-hero-actions .btn{width:100%}
-      .hp-cards,.hp-boxes-4,.hp-boxes-5{grid-template-columns:1fr}
-      .hp-row{grid-template-columns:1fr;gap:16px}.hp-row-img{width:100%;height:180px}
-      .hp-exp-gallery{grid-template-columns:1fr}
-      .hp-suburbs{grid-template-columns:1fr 1fr}
+      .hp-hero-inner{padding:40px 0 210px}.hp-hero-actions .btn{width:100%}
+      .hp-cards,.hp-boxes-4,.hp-process-grid{grid-template-columns:1fr}
+      .hp-process-step{padding:24px 0 0}
+      .hp-row{grid-template-columns:1fr;gap:16px;padding:18px}.hp-row-img{width:100%;height:180px}
+      .hp-exp-gallery{grid-template-columns:1fr}.hp-exp-gallery img{height:220px}
       .hp-quote{padding:26px}
+      .hp-zone-select-wrap{width:100%}
+      .hp-cta .wrap{padding:72px 0}.hp-cta-actions .btn{width:100%}
+      .hp-faq-list summary{padding:14px 14px 14px 18px;font-size:17px}
+      .hp-faq-list summary:after{flex-basis:40px;width:40px;height:40px}
+      .hp-faq-list details p{padding:0 18px 20px;font-size:15.5px}
+      .hp-help{right:16px;bottom:16px}
     }
     /* product page extras */
     .prod-h{margin:34px 0 14px;font-size:19px;font-weight:700;letter-spacing:0}
@@ -300,80 +371,7 @@
     .footer-col a:hover{color:#fff}
     .footer-bottom{color:var(--muted);font-size:11px}
 
-    /* ============ homepage overrides to match the fig exactly ============ */
-    .hp-h2{font-family:var(--display);font-weight:600;font-size:clamp(28px,3.4vw,48px);letter-spacing:-.02em;line-height:1.15;color:var(--ink)}
-    .hp-sub{color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.55}
-    .hp-sec-dark .hp-sub{color:#c4c8c3}
-    .hp-sec-soft{background:var(--soft)}
-    .hp-sec-sand{background:var(--sand)}
-    .hp-sec-dark{background:var(--ink);color:#fff}
-    .hp-sec-dark .hp-h2{color:#fff}
-
-    .hp-hero{background:var(--ink)}
-    .hp-hero:after{background:linear-gradient(180deg,rgba(43,43,40,.8),rgba(43,43,40,.46) 42%,rgba(43,43,40,.9))}
-    .hp-hero h1{font-family:var(--display);font-weight:700;color:#fff}
-    .hp-hero p{color:var(--soft);font-family:var(--sans);font-size:16px;line-height:1.5}
-    .hp-hero-meta{color:var(--muted)!important}
-
-    .hp-brands{background:var(--soft);border-bottom:0}
-    .hp-brands h2{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--tan)}
-    .hp-brand{border:1px solid var(--line);border-radius:var(--btn-radius);background:#fff;color:var(--muted);font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.06em}
-
-    .hp-row{border-top:1px solid var(--line)}
-    .hp-row:last-child{border-bottom:1px solid var(--line)}
-    .hp-row h3{font-family:var(--sans);font-size:18px;font-weight:700;line-height:1.4;letter-spacing:0;color:var(--ink)}
-    .hp-row p{color:var(--muted);font-size:16px;line-height:1.3}
-    .hp-row-img{border-radius:var(--btn-radius)}
-
-    .hp-exp-label{color:var(--muted);font-family:var(--sans);font-size:16px}
-    .hp-exp-body h2{font-family:var(--display);font-weight:600;color:var(--ink);letter-spacing:-.02em}
-    .hp-exp-body p{color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.7}
-    .hp-exp-body p.hp-strong{color:var(--display-ink);font-weight:600;font-size:18px}
-    .hp-exp-gallery img{border-radius:var(--btn-radius)}
-
-    .hp-card{padding:40px 40px 106px;border:0;border-radius:var(--btn-radius);background:var(--soft)}
-    .hp-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-    .hp-card img{border-radius:var(--btn-radius);margin-bottom:24px}
-    .hp-card h3{font-family:var(--display);font-size:28px;font-weight:500;letter-spacing:-.01em;line-height:1.3;color:var(--display-ink)}
-    .hp-card p{color:var(--body);font-family:var(--display);font-size:18px;line-height:1.4}
-    .hp-card-go{right:40px;bottom:40px;width:66px;height:66px;border-radius:var(--btn-radius);background:#fff;color:var(--green);font-size:20px}
-    .hp-card:hover .hp-card-go{background:var(--green);color:#fff;transform:none}
-
-    .hp-box{border-top:2px solid var(--tan)}
-    .hp-sec-dark .hp-box{border-top-color:var(--lime)}
-    .hp-box-num{font-family:var(--display);color:var(--tan)}
-    .hp-sec-dark .hp-box-num{color:var(--lime)}
-    .hp-box h3{font-family:var(--sans);font-size:18px;font-weight:700;letter-spacing:0;color:var(--ink)}
-    .hp-sec-dark .hp-box h3{color:#fff}
-    .hp-box p{color:var(--muted);font-size:16px;line-height:1.3}
-    .hp-boxes-cta span{color:var(--body);font-size:16px}
-    .hp-sec-dark .hp-boxes-cta span{color:var(--muted)}
-
-    .hp-suburbs ul{color:var(--body);font-family:var(--sans);font-size:16px}
-    .hp-suburbs strong{color:var(--display-ink);font-weight:700}
-    .hp-area-map{border-radius:var(--btn-radius)}
-
-    .hp-cta{background:var(--ink)}
-    .hp-cta h2{font-family:var(--display);font-weight:700;color:#fff}
-    .hp-cta p{color:var(--soft);font-family:var(--sans);font-size:16px}
-    .hp-cta-note{color:#fff!important;font-family:var(--sans);font-weight:500;font-size:15px!important}
-    .hp-cta-note a{color:var(--lime)}
-
-    /* testimonial: white card, r8, tan quote mark (fig) */
-    .hp-quote{padding:40px;border-radius:var(--radius);background:#fff;color:var(--ink)}
-    .hp-quote-mark{color:var(--tan)}
-    .hp-quote blockquote{font-family:var(--sans);font-size:clamp(16px,1.5vw,19px);font-weight:400;line-height:1.5;letter-spacing:0;color:var(--ink)}
-    .hp-quote-by img{border-radius:50%;background:var(--sand)}
-    .hp-quote-by strong{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink)}
-    .hp-quote-by span{color:var(--muted);font-size:13px}
-
-    .hp-contact-lines{border-radius:var(--btn-radius);background:#fff}
-    .hp-contact-lines a{color:var(--display-ink)}
-    .hp-faq-list details{border:1px solid var(--line);border-radius:var(--btn-radius);background:#fff}
-    .hp-faq-list summary{font-family:var(--sans);font-size:20px;font-weight:500;letter-spacing:-.01em}
-    .hp-faq-list details p{font-size:18px;line-height:1.4;color:var(--body)}
-
-    @media(max-width:840px){.hp-card{padding:24px 24px 88px}.hp-card-go{right:24px;bottom:24px;width:56px;height:56px}}
+    /* ============ homepage refinements ============ */
     /* palette sweep: remaining legacy components onto the fig palette */
     .brand-ribbon{border-bottom:1px solid var(--line);background:var(--soft)}
     .brand-cell{border-left:1px solid var(--line)}
@@ -392,37 +390,7 @@
     .contact-item strong{font-family:var(--display);font-weight:600;color:var(--display-ink)}
     .section-head p{color:var(--body);font-size:16px}
     .prod-h{font-family:var(--display);font-weight:600;color:var(--display-ink)}
-    /* --- section reworks: exp gallery, area photo, split CTA, 3 testimonials --- */
-    .hp-exp-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px 0 0;max-width:1034px}
-    .hp-exp-gallery figure{margin:0}
-    .hp-exp-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--btn-radius);background:var(--soft)}
-    .hp-exp-gallery figcaption{margin-top:10px;color:var(--muted);font-family:var(--sans);font-size:13px;font-weight:600}
-
-    .hp-area-photo{position:relative;display:block;overflow:hidden;border-radius:var(--btn-radius);background:var(--soft)}
-    .hp-area-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
-    .hp-area-photo:hover img{transform:scale(1.03)}
-    .hp-area-photo span{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:8px;padding:56px 24px 22px;background:linear-gradient(0deg,rgba(11,25,28,.86),transparent);color:#fff;font-family:var(--sans);font-size:15px;font-weight:600}
-    .hp-area-photo:hover span{gap:13px}
-
-    .hp-cta .wrap{text-align:left}
-    .hp-cta-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
-    .hp-cta-copy h2{margin:0 0 14px}
-    .hp-cta p{max-width:520px;margin:0}
-    .hp-cta-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px;justify-self:end}
-    .hp-cta-actions .btn{min-width:230px}
-    .hp-cta .hp-cta-note{margin:8px 0 0!important}
-
-    .hp-testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-    .hp-testi-grid .hp-quote{position:relative;display:flex;flex-direction:column;margin:0;padding:32px}
-    .hp-testi-grid blockquote{flex:1;margin:0 0 26px}
-    .hp-quote-flag{position:absolute;right:16px;top:16px;padding:4px 9px;border-radius:4px;background:rgba(140,107,62,.12);color:var(--tan);font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-    .hp-quote-by{display:flex;align-items:center;gap:14px}
-    .hp-avatar{flex:0 0 auto;width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--sand);color:var(--green);font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.04em}
-    .hp-quote-by>span:last-child{display:block}
-
-    @media(max-width:1050px){.hp-exp-gallery{max-width:none}}
-    @media(max-width:840px){.hp-testi-grid{grid-template-columns:1fr 1fr}.hp-cta-grid{grid-template-columns:1fr;gap:32px}.hp-cta-actions{justify-self:start}}
-    @media(max-width:560px){.hp-testi-grid,.hp-exp-gallery{grid-template-columns:1fr}.hp-cta-actions .btn{width:100%;min-width:0}}
+    /* --- end homepage section styles --- */
     /* --- remove the circle icon that sat before every eyebrow subheading --- */
     .eyebrow:before,.hp-eyebrow:before{content:none!important;display:none!important}
     .eyebrow,.hp-eyebrow{display:block;gap:0}
@@ -701,40 +669,62 @@
     const familyLinks={openers:[['Overhead door openers','/garage-door-openers/overhead-door-openers/'],['Roller door openers','/garage-door-openers/roller-door-openers/'],['Door opener accessories','/garage-door-openers/accessories/']],gates:[['Sliding gate openers','/gate-openers/sliding/'],['Swing gate openers','/gate-openers/swing/'],['Gate opener accessories','/gate-openers/accessories/']],doors:[['Overhead garage doors','/garage-doors/overhead-garage-doors/',[['Sectional garage doors','/garage-doors/overhead-garage-doors/sectional-garage-doors/'],['Tilt garage doors','/garage-doors/overhead-garage-doors/tilt-garage-doors/']]],['Roller doors','/garage-doors/roller-doors/'],['Industrial roller shutters','/garage-doors/industrial-roller-shutters/']],brands:[['Merlin','/brands/merlin/'],['Grifco','/brands/grifco/']]};
     function l(path,label,cls=''){return `<a class="${cls}" href="#${path}">${label}</a>`}function flatLinks(items){const out=[];(items||[]).forEach(([label,path,sub])=>{out.push([label,path,0]);(sub||[]).forEach(([sl,sp])=>out.push([sl,sp,1]))});return out}function renderNav(path){document.querySelector('#main-nav').innerHTML=nav.map(([label,route,fam])=>{const kids=flatLinks(familyLinks[fam]);const open=path.startsWith(route)||kids.some(([,r])=>path.startsWith(r));const drop=kids.length>1?`<div class="nav-drop">${kids.map(([kl,kr,d])=>l(kr,kl,`${d?'sub ':''}${path===kr?'active':''}`.trim())).join('')}</div>`:'';return `<div class="nav-item${drop?'':' no-drop'}">${l(route,label,open?'active':'')}${drop}</div>`}).join('')}function getCart(){try{return JSON.parse(localStorage.getItem('sidsQuoteCart')||'{}')}catch{return {}}}function saveCart(cart){localStorage.setItem('sidsQuoteCart',JSON.stringify(cart));updateCount()}function updateCount(){document.querySelector('#quote-count').textContent=Object.values(getCart()).reduce((a,b)=>a+b,0)}function addToCart(slug){const cart=getCart();cart[slug]=(cart[slug]||0)+1;saveCart(cart)}
     function brands(){return `<div class="brand-ribbon"><div class="wrap"><strong>Brands we supply and install</strong><a class="brand-cell" href="#/brands/merlin/"><img src="${A}figma/merlin.png" alt="Merlin"></a><a class="brand-cell" href="#/brands/grifco/"><img src="${A}figma/grifco.png" alt="Grifco"></a><a class="brand-cell" href="#/garage-doors/"><img src="${A}logos/imgi_193_steel-line-logo-300x70.png" alt="Steel-Line"></a></div></div>`}function ctaBand(title='Tell us about your door, gate or access project.',route='/quote/',label='Request a free quote'){return `<section class="cta-band"><div class="wrap"><h2>${title}</h2><a class="btn btn-primary" href="#${route}">${label} ${arrow()}</a></div></section>`}
-    const hpBrands=[['Merlin','figma/merlin.png','/brands/merlin/'],['Grifco','figma/grifco.png','/brands/grifco/'],['B&D',null,'/garage-doors/'],['Steel-Line','logos/imgi_193_steel-line-logo-300x70.png','/garage-doors/'],['Gliderol',null,'/garage-doors/']];
+    const hpBrands=[['Merlin','figma/merlin.png','/brands/merlin/'],['Grifco','figma/grifco.png','/brands/grifco/'],['B&D','logos/bd-logo.png','/garage-doors/'],['Steel-Line','logos/imgi_193_steel-line-logo-300x70.png','/garage-doors/'],['Gliderol','logos/gliderol-logo.png','/garage-doors/']];
     const hpSolutions=[['/garage-door-openers/','Garage door openers','Merlin and Grifco automation for overhead sectional, tilt, roller and commercial doors, balanced and serviced for long motor life.','figma/garage-opener.jpg'],['/gate-openers/','Gate openers','Merlin and Grifco sliding and swing gate kits, plus retrofitted Merlin receivers so doors and gates can work off one remote.','figma/automatic-gate.jpg'],['/garage-doors/','Garage doors','B&D, Steel-Line and Gliderol sectional overhead and roller doors made to measure, alongside custom workshop units and tilt doors on application.','figma/garage-doors.jpg'],['/smart-connectivity-kits/','Smart connectivity kits','myQ gateways and wireless beam bundles so a compatible door or gate can be opened, closed and monitored from your phone.','figma/connected-garage.jpg'],['/garage-door-repairs-servicing/','Servicing and repairs','Scheduled maintenance every 3 to 18 months, root-cause fault finding, spring and cable replacement, and door or gate realignment.','imgi_15_Repairmanrepairgaragedooropener.Garagedoorreplacementgaragedoorrepair.-300x194.png']];
-    const hpCards=[['/industries/residential/','Homes','Quiet, myQ-ready openers and made-to-measure doors for Brisbane houses, townhouses and units, installed by the same team that services them.','imgi_226_Garage-Door-banner-300x126.png'],['/industries/commercial/','Business premises','Light commercial roller and sectional automation for workshops, warehouses and retail, chosen around door size, cycles and access control.','imgi_227_Copy-of-Slide-Gate-22-banner-300x126.png'],['/industries/industrial/','Industrial sites','Three-phase Grifco shutter drives, bar grilles and heavy industrial closures specified against door area, duty cycle and site power.','imgi_24_top-banner-dim-300x200.png']];
+    const hpCards=hpSolutions.slice(0,4).map(([route,title,desc,pic])=>[
+      route,route==='/smart-connectivity-kits/'?'Smart connectivity':title,desc,pic
+    ]);
     const hpSupport=[['Scheduled servicing','Regular servicing every 3 to 18 months keeps springs, cables, tracks and the operator working within tolerance and helps protect opener warranties.'],['Repairs and fault finding','We diagnose the root cause behind doors that stall, reverse or run noisily, replacing broken springs, cables, hinges, drive belts and logic panels safely.'],['Door and gate realignment','Tracks, guides and gate hardware are re-set so the door runs true again, preventing premature wear on new or existing openers.'],['Parts, remotes and receivers','Replacement Merlin remotes, wireless keypads, external receivers, safety beams, backup batteries and slide gate racking.']];
-    const hpProcess=[['01','Request','Fill out our fast online form or call us directly on (07) 3352 4418.'],['02','Quote','Book an onsite measure and receive a transparent, fixed-price quote with no obligation.'],['03','Order','Confirm your selected doors, openers or package deal and pay your deposit.'],['04','Install','Our licensed and insured installer arrives on time to complete the job cleanly.']];
-    const hpProjects=[['imgi_434_8_1_2-300x225.png','Timber-slat sectional garage door on a Brisbane carport','Custom timber-look sectional door'],['imgi_405_9_1_2-300x225.png','Timber garage door installed under a carport','Made-to-measure overhead door'],['imgi_422_18_1_2-300x225.png','Automatic timber-slat sliding gate','Automated slat sliding gate']];
+    const hpProcess=[['01','Request','Fill out our fast online form or call us directly on (07) 3352 4418.'],['02','Quote','Book an onsite measure and receive a transparent, fixed-price quote with no obligation.'],['03','Order','Confirm your selected doors, openers or package deal and pay your deposit.'],['04','Install','Our licensed and insured installer arrives on time to complete the job cleanly.'],['05','Support','Ongoing scheduled servicing to keep your door or gate running safely and help protect warranties.']];
+    const hpProjects=[['homepage/exp-left.jpg','Custom timber-look sectional garage door on a Brisbane home'],['homepage/exp-centre.png','Garage architectural floor plan specification'],['homepage/exp-right.jpg','Modern two-storey Brisbane home with charcoal sectional garage door']];
     const hpTestimonials=[
       {quote:"Dear Sid's Doors and staff, thank you for being more than professional, punctual and courteous. We are over the moon with the end result. I will be referring you to our neighbours.",name:'Lora &amp; Ian, Chelmer',role:'Brisbane homeowners',initials:'LI'},
       {quote:'Our roller door had been noisy for years. The team quoted honestly, replaced what actually needed replacing and left the garage tidy. It runs quieter now than when it was new.',name:'Marcus T., Ashgrove',role:'Homeowner',initials:'MT',placeholder:true},
       {quote:'We run three shutters at the workshop and Sid&rsquo;s service all of them. Same technician each visit, so nothing has to be explained twice. Downtime has dropped to almost nothing.',name:'Rachel P., Stafford',role:'Workshop manager',initials:'RP',placeholder:true}
     ];
-    const hpSuburbs=[['Brisbane metro','Bowen Hills','Teneriffe','Bardon','Alderley'],['North-west','Lutwyche','Stafford','Windsor','Mitchelton'],['Inner north','Enoggera','Ashgrove','Newmarket','Grange']];
+    const hpZones=[
+      {label:'Zone 1 (0–3 km)',cols:[['Alderley','Enoggera','Gaythorne','Newmarket'],['Grange','Wilston','Windsor','Everton Park']]},
+      {label:'Zone 2 (3–6 km)',cols:[['Everton Hills','Ashgrove','Kedron','Kelvin Grove','Gordon Park'],['Lutwyche','Wooloowin','Mitchelton','Keperra','Stafford'],['Stafford Heights','Herston','Red Hill','Paddington','Bardon']]},
+      {label:'Zone 3 (6–9 km)',cols:[['Chermside','Chermside West','Albion','Clayfield','Ascot'],['Hamilton','Hendra','McDowall','Arana Hills'],['Ferny Grove','The Gap','St Lucia','Toowong','Auchenflower','Milton']]},
+      {label:'Zone 4 (9–12 km)',cols:[['Aspley','Geebung','Nundah','Wavell Heights','Northgate'],['Bridgeman Downs','Carseldine','Brookfield','Kenmore','Indooroopilly'],['Taringa','Chelmer','Graceville']]},
+      {label:'Zone 5 (12–15 km)',cols:[['Banyo','Boondall','Virginia','Albany Creek'],['Eatons Hill','Ferny Hills','Pullenvale']]},
+      {label:'Zone 6 (15–18 km)',cols:[['Bracken Ridge','Sandgate','Nudgee','Mt Ommaney','Jindalee']]},
+      {label:'Zone 7 (18–21 km)',cols:[['Warner','Cashmere','Upper Brookfield','Brookfield','Anstead']]},
+      {label:'Zone 8 (21–25 km)',cols:[['Closeburn','Samford Valley']]}
+    ];
+    const renderZoneCols=z=>z.cols.map(col=>`<ul>${col.map(s=>`<li>${s}</li>`).join('')}</ul>`).join('');
     function home(){document.title="Sid's Doors | Garage doors, openers and gates in Brisbane";return `<div class="hp reveal">
-      <section class="hp-hero"><img class="hp-hero-bg" src="${A}homepage/hero-house-1920.png" alt="Brisbane home with an automatic garage door"><div class="hp-hero-inner"><h1>Garage Door &amp; Opener Specialists in Brisbane since 1979</h1><p>Professional, personal and punctual service from a fully licensed and insured team. Supply &amp; install, upgrades, servicing, repairs and replacements across South East Queensland.</p><div class="hp-hero-actions"><a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a><a class="btn btn-outline" href="tel:0733524418">Call (07) 3352 4418</a></div><p class="hp-hero-meta">Ask about combo deals on new Garage Doors &amp; Openers, part upgrades, and Gate Openers with accessories.</p></div></section>
+      <section class="hp-hero"><img class="hp-hero-bg" src="${A}homepage/hero-queenslander-1920.jpg" alt="Brisbane Queenslander home with a white sectional garage door at sunset" fetchpriority="high"><div class="hp-hero-inner"><h1>Garage Door &amp; Opener Specialists in Brisbane since 1979</h1><p>Professional, personal and punctual service from a fully licensed and insured team. Supply &amp; install, upgrades, servicing, repairs and replacements across South East Queensland.</p><div class="hp-hero-actions"><a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a><a class="btn btn-outline" href="tel:0733524418">Call (07) 3352 4418</a></div><p class="hp-hero-meta">Ask about combo deals on new Garage Doors &amp; Openers, part upgrades, and Gate Openers with accessories.</p></div></section>
 
-      <section class="hp-brands"><div class="wrap"><h2>Trusted brands</h2><div class="hp-brand-row"><div class="hp-brand-track">${[...hpBrands,...hpBrands].map(([name,logo,route])=>`<a class="hp-brand" href="#${route}" aria-label="${name}">${logo?`<img src="${A+logo}" alt="${name}">`:`<span>${name}</span>`}</a>`).join('')}</div></div></div></section>
+      <section class="hp-solutions-band"><img class="hp-sol-bg" src="${A}homepage/solutions-bg-1920.jpg" alt="" aria-hidden="true" loading="lazy"><div class="wrap hp-solutions"><div class="hp-solutions-aside"><p class="hp-eyebrow">What we do</p><h2 class="hp-h2">Complete door and gate solutions</h2><p class="hp-sub">From new installations and automation through to repairs and ongoing servicing, we cover residential, commercial and industrial properties.</p><a class="btn btn-primary" href="#/garage-door-openers/">Learn more ${arrow()}</a></div><div class="hp-sol-list">${hpSolutions.map(([route,title,desc,pic])=>`<a class="hp-row" href="#${route}"><div><h3>${title}</h3><p>${desc}</p><span class="hp-link">Explore ${arrow()}</span></div><img class="hp-row-img" src="${A+pic}" alt="${title}" loading="lazy"></a>`).join('')}</div></div></section>
 
-      <section class="hp-sec hp-sec-soft"><div class="wrap hp-solutions"><div class="hp-solutions-aside"><p class="hp-eyebrow">What we do</p><h2 class="hp-h2">Complete door and gate solutions</h2><p class="hp-sub">From new installations and automation through to repairs and ongoing servicing, we cover residential, commercial and industrial properties.</p></div><div>${hpSolutions.map(([route,title,desc,pic])=>`<a class="hp-row" href="#${route}"><div><h3>${title}</h3><p>${desc}</p><span class="hp-link">Explore ${arrow()}</span></div><img class="hp-row-img" src="${A+pic}" alt="${title}" loading="lazy"></a>`).join('')}</div></div></section>
+      <section class="hp-testi-sec"><div class="hp-testi-band"><div class="wrap hp-testi-layout"><div class="hp-testi-aside"><p class="hp-eyebrow">Testimonials</p><h2 class="hp-h2">Reputation is everything, and our work is quality</h2><p class="hp-sub">Most of our work comes from repeat customers and referrals across Brisbane's northern suburbs.</p><a class="btn btn-primary" href="#/about/">More about us ${arrow()}</a></div><div class="hp-testi-stage" aria-roledescription="carousel" aria-label="Customer testimonials"><div class="hp-testi-viewport"><div class="hp-testi-track" id="hp-testi-track">${hpTestimonials.map(t=>`<div class="hp-testi-slide"><figure class="hp-quote"><span class="hp-quote-mark" aria-hidden="true">&ldquo;</span><blockquote>${t.quote}</blockquote><figcaption class="hp-quote-by"><span class="hp-avatar" aria-hidden="true">${t.initials}</span><span><strong>${t.name}</strong><span>${t.role}</span></span></figcaption></figure></div>`).join('')}</div></div><div class="hp-testi-nav"><span class="hp-testi-count" id="hp-testi-count" aria-live="polite">1 / ${hpTestimonials.length}</span><button class="hp-testi-btn" id="hp-testi-prev" type="button" aria-label="Previous testimonial">←</button><button class="hp-testi-btn" id="hp-testi-next" type="button" aria-label="Next testimonial">→</button></div></div></div></div></section>
 
-      <section class="hp-sec hp-sec-sand"><div class="wrap"><div class="hp-exp"><div class="hp-exp-label">Based<br>in Alderley QLD</div><div class="hp-exp-body"><h2>Experience you can rely on</h2><p class="hp-strong">Local expertise. Quality solutions. Personal service.</p><p>Since 1979, Sid's Doors has been helping Brisbane customers find the right solutions for their doors, gates and automation needs.</p><p>From selecting the right product to professional installation and ongoing servicing, we take the time to understand your requirements and make sure the solution is right for your property, your budget and the way you use it.</p><p>As an independent local company, we work with a range of trusted brands while also manufacturing many custom-designed doors and gates in our own workshop. That means we can recommend the right solution for the job, rather than taking a one-size-fits-all approach.</p><div class="hp-exp-gallery">${hpProjects.map(([pic,alt,cap])=>`<figure>${img(pic,alt)}<figcaption>${cap}</figcaption></figure>`).join('')}</div><p style="margin-top:32px"><a class="hp-link" href="#/about/">More about Sid's Doors ${arrow()}</a></p></div></div></div></section>
+      <section class="hp-sec"><div class="wrap"><div class="hp-head"><div class="hp-head-copy"><p class="hp-eyebrow">Solutions for every property</p><h2 class="hp-h2">Custom tailored for diverse spaces</h2><p class="hp-sub">The right door, gate and operator depend on the opening, the traffic it carries and the site. We specify each system around all three.</p></div><a class="btn btn-primary" href="#/contact/">Let’s talk ${arrow()}</a></div><div class="hp-cards">${hpCards.map(([route,title,desc,pic])=>`<a class="hp-card" href="#${route}">${img(pic,title)}<h3>${title}</h3><p>${desc}</p><span class="hp-card-go" aria-hidden="true">→</span></a>`).join('')}</div></div></section>
 
-      <section class="hp-sec"><div class="wrap"><div class="hp-head"><div class="hp-head-copy"><p class="hp-eyebrow">Solutions for every property</p><h2 class="hp-h2">Custom tailored for diverse spaces</h2><p class="hp-sub">The right door, gate and operator depend on the opening, the traffic it carries and the site. We specify each system around all three.</p></div><a class="btn btn-outline" href="#/contact/">Let’s talk</a></div><div class="hp-cards">${hpCards.map(([route,title,desc,pic])=>`<a class="hp-card" href="#${route}">${img(pic,title)}<h3>${title}</h3><p>${desc}</p><span class="hp-card-go" aria-hidden="true">→</span></a>`).join('')}</div></div></section>
+      <section class="hp-sec hp-sec-sand"><div class="wrap"><div class="hp-exp"><div class="hp-exp-label">Based<br>in Alderley QLD</div><div class="hp-exp-body"><h2>Experience you can rely on</h2><p class="hp-strong">Local expertise. Quality solutions. Personal service.</p><p>Since 1979, Sid's Doors has been helping Brisbane customers find the right solutions for their doors, gates and automation needs.</p><p>From selecting the right product to professional installation and ongoing servicing, we take the time to understand your requirements and make sure the solution is right for your property, your budget and the way you use it.</p><p>As an independent local company, we work with a range of trusted brands while also manufacturing many custom-designed doors and gates in our own workshop. That means we can recommend the right solution for the job, rather than taking a one-size-fits-all approach.</p><div class="hp-exp-gallery">${hpProjects.map(([pic,alt])=>img(pic,alt)).join('')}</div><p style="margin-top:32px"><a class="hp-link" href="#/about/">More about Sid's Doors ${arrow()}</a></p></div></div></div></section>
 
-      <section class="hp-sec hp-sec-dark"><div class="wrap"><div class="hp-head"><div class="hp-head-copy"><p class="hp-eyebrow">Service and support</p><h2 class="hp-h2">Keeping your doors and gates working safely</h2><p class="hp-sub">A door that is serviced runs quieter, lasts longer and is far less likely to fail at the worst possible moment.</p></div></div><div class="hp-boxes hp-boxes-4">${hpSupport.map(([title,desc])=>`<div class="hp-box"><h3>${title}</h3><p>${desc}</p></div>`).join('')}</div><div class="hp-boxes-cta"><a class="btn btn-green" href="#/garage-door-repairs-servicing/">Book a service ${arrow()}</a><span>or call us <a class="hp-link" href="tel:0733524418">(07) 3352 4418</a></span></div></div></section>
+      <section class="hp-sec hp-sec-dark"><div class="wrap"><div class="hp-head"><div class="hp-head-copy"><p class="hp-eyebrow">Service and support</p><h2 class="hp-h2">Keeping your doors and gates working safely</h2><p class="hp-sub">A door that is serviced runs quieter, lasts longer and is far less likely to fail at the worst possible moment.</p></div></div><div class="hp-boxes hp-boxes-4">${hpSupport.map(([title,desc])=>`<div class="hp-glass-box"><h3>${title}</h3><p>${desc}</p></div>`).join('')}</div><div class="hp-boxes-cta"><a class="btn btn-primary" href="#/garage-door-repairs-servicing/">Book a service ${arrow()}</a><span>or call us <a class="hp-link" href="tel:0733524418">(07) 3352 4418</a></span></div></div></section>
 
-      <section class="hp-sec"><div class="wrap hp-area"><div><p class="hp-eyebrow">Where we work</p><h2 class="hp-h2">Servicing Brisbane and South East Queensland</h2><p class="hp-sub">Our local garage door installers are ready to help no matter how big or small the job. Sid’s service all areas of Brisbane’s northern suburbs, so we can be there without delay.</p><div class="hp-suburbs">${hpSuburbs.map(col=>`<div><strong>${col[0]}</strong><ul>${col.slice(1).map(s=>`<li>${s}</li>`).join('')}</ul></div>`).join('')}</div><p class="hp-sub">We offer free quotes on all residential and commercial jobs, so <a class="hp-link" href="#/contact/">contact us today</a> to discuss your service needs.</p></div><a class="hp-area-photo" href="#/service-areas/brisbane-northside/">${img('imgi_408_14_1_2-300x225.png','Double sectional garage door installed on a Brisbane northside home')}<span>See all 54 Brisbane suburbs serviced ${arrow()}</span></a></div></section>
+      <section class="hp-sec"><div class="wrap hp-area"><div><div class="hp-area-head"><p class="hp-eyebrow">Keep it local</p><h2 class="hp-h2">Servicing Brisbane and South East Queensland</h2><p class="hp-sub">Our local garage door installers are ready to help no matter how big or small the job. Sid’s service all areas of Brisbane’s northern suburbs, so we can be there without delay. We offer free quotes on all residential and commercial jobs, so <a class="hp-link" href="#/contact/">contact us today</a> to discuss your service needs.</p></div><p class="hp-zone-prompt">Check if we service your area.<br>Select a zone below to view the locations we currently service.</p><div class="hp-zone-select-wrap"><select class="hp-zone-select" id="hp-zone-select" aria-label="Select service zone">${hpZones.map((z,i)=>`<option value="${i}">${z.label}</option>`).join('')}</select><span class="hp-zone-chevron" aria-hidden="true"><svg width="14" height="8" viewBox="0 0 14 8" fill="none"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="hp-zone-suburbs" id="hp-zone-suburbs" aria-live="polite">${renderZoneCols(hpZones[0])}</div><a class="hp-link" href="#/service-areas/brisbane-northside/">See all 54 Brisbane suburbs serviced ${arrow()}</a></div><a class="hp-area-photo" href="#/service-areas/brisbane-northside/">${img('homepage/service-area-home.jpg','Double garage doors installed on a Brisbane northside home')}</a></div></section>
 
-      <section class="hp-sec hp-sec-soft"><div class="wrap"><div class="hp-head"><div class="hp-head-copy"><p class="hp-eyebrow">Our process</p><h2 class="hp-h2">How it works</h2></div></div><div class="hp-boxes hp-boxes-4">${hpProcess.map(([n,title,desc])=>`<div class="hp-box"><span class="hp-box-num">${n}</span><h3>${title}</h3><p>${desc}</p></div>`).join('')}</div></div></section>
+      <section class="hp-process-sec hp-sec-soft"><div class="wrap"><div class="hp-process-head"><p class="hp-eyebrow">Our process</p><h2 class="hp-h2">How it works</h2></div><div class="hp-process-grid">${hpProcess.map(([n,title,desc])=>`<div class="hp-process-step"><span class="hp-box-num">${n}</span><h3>${title}</h3><p>${desc}</p></div>`).join('')}</div></div></section>
 
-      <section class="hp-cta"><img class="hp-cta-bg" src="${A}imgi_24_top-banner-dim-300x200.png" alt="" aria-hidden="true"><div class="wrap hp-cta-grid"><div class="hp-cta-copy"><h2>Ready to get started?</h2><p>Whether you need a new door, automation, repairs or ongoing servicing, talk to the Sid’s team.</p></div><div class="hp-cta-actions"><a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a><a class="btn btn-outline" href="#/garage-door-repairs-servicing/">Book a service</a><p class="hp-cta-note">Need urgent repairs? <a href="tel:0733524418">Call us on (07) 3352 4418</a></p></div></div></section>
+      <section class="hp-brands"><div class="wrap"><h2>Trusted Brands</h2><div class="hp-brand-row"><div class="hp-brand-track">${[...hpBrands,...hpBrands].map(([name,logo,route])=>`<a class="hp-brand" href="#${route}" aria-label="${name}">${logo?`<img src="${A+logo}" alt="${name}">`:`<span>${name}</span>`}</a>`).join('')}</div></div></div></section>
 
-      <section class="hp-sec hp-sec-soft"><div class="wrap"><div class="hp-head"><div class="hp-head-copy"><p class="hp-eyebrow">Testimonials</p><h2 class="hp-h2">Reputation is everything, and our work is quality</h2><p class="hp-sub">Most of our work comes from repeat customers and referrals across Brisbane's northern suburbs.</p></div></div><div class="hp-testi-grid">${hpTestimonials.map(t=>`<figure class="hp-quote"><span class="hp-quote-mark" aria-hidden="true">&ldquo;</span><blockquote>${t.quote}</blockquote><figcaption class="hp-quote-by"><span class="hp-avatar" aria-hidden="true">${t.initials}</span><span><strong>${t.name}</strong><span>${t.role}</span></span></figcaption></figure>`).join('')}</div></div></section>
+      <section class="hp-cta"><img class="hp-cta-bg" src="${A}homepage/cta-shutter-1920.jpg" alt="" aria-hidden="true" loading="lazy"><div class="wrap"><h2>Ready to get started?</h2><p>Whether you need a new door, automation, repairs or ongoing servicing, talk to the Sid’s team.</p><div class="hp-cta-actions"><a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a><a class="btn btn-outline" href="#/garage-door-repairs-servicing/">Book a service</a></div><p class="hp-cta-note">Need urgent repairs? <a href="tel:0733524418">Call us on (07) 3352 4418</a></p></div></section>
 
-      <section class="hp-sec"><div class="wrap hp-faq"><div><p class="hp-eyebrow">Frequently asked questions</p><h2 class="hp-h2">We’re here to help</h2><p class="hp-sub">If you need further information or have any questions, please contact us by email or phone. Our team will be happy to assist you.</p><div class="hp-contact-lines"><a href="mailto:info@sidsdoors.com.au"><span aria-hidden="true">✉</span> info@sidsdoors.com.au</a><a href="tel:0733524418"><span aria-hidden="true">✆</span> 07 3352 4418</a></div><p style="margin-top:24px"><a class="hp-link" href="#/faq/">See all FAQs ${arrow()}</a></p></div><div class="hp-faq-list">${faqs.slice(0,5).map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></div></section>
+      <section class="hp-sec"><div class="wrap hp-faq"><div><p class="hp-eyebrow">Frequently asked questions</p><h2 class="hp-h2">We’re here to help</h2><p class="hp-sub">If you need further information or have any questions, please contact us by email or phone. Our team will be happy to assist you.</p><div class="hp-contact-lines"><a href="mailto:info@sidsdoors.com.au"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16v12H4V6zm0 0l8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> info@sidsdoors.com.au</a><a href="tel:0733524418"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> 07 3352 4418</a></div><p style="margin-top:24px"><a class="hp-link" href="#/faq/">See all FAQs ${arrow()}</a></p></div><div class="hp-faq-list">${faqs.slice(0,5).map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></div></section>
+
+      <aside class="hp-help" aria-label="Quick contact">
+        <button class="hp-help-toggle" id="hp-help-open" type="button" aria-expanded="false" aria-controls="hp-help-card"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2v10z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Need Help ?</button>
+        <div class="hp-help-card" id="hp-help-card" hidden>
+          <button class="hp-help-close" id="hp-help-close" type="button" aria-label="Close help card">×</button>
+          <h3>Need help with your door or gate?</h3>
+          <div class="hp-help-links"><a href="tel:0733524418">(07) 3352 4418</a><a href="mailto:info@sidsdoors.com.au">info@sidsdoors.com.au</a></div>
+          <a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a>
+        </div>
+      </aside>
     </div>`}
     function breadcrumbs(route){const parts=route.split('/').filter(Boolean);let built='';const out=['<a href="#/">Home</a>'];parts.forEach((part,i)=>{built+='/'+part;const r=routes[built+'/'];out.push(i===parts.length-1||!r?(r?.label||part.replaceAll('-',' ')):`<a href="#${built}/">${r.label}</a>`)});return out.join(' / ')}function pageHero(route,p){return `<section class="page-hero"><div class="wrap page-hero-grid"><div class="page-hero-copy"><div class="breadcrumbs">${breadcrumbs(route)}</div><p class="eyebrow">${p.kicker}</p><h1>${p.label}</h1><p>${p.intro}</p>${p.quote||p.cart?'':`<div class="hero-actions"><a class="btn btn-primary" href="#/quote/">Get a free quote ${arrow()}</a>${p.service?'<a class="btn btn-outline" href="tel:0733524418">Call 07 3352 4418</a>':''}</div>`}</div><div class="page-hero-media">${img(p.image,p.label)}</div></div></section>`}function subnav(route,p){if(!p.family||!familyLinks[p.family]||!familyLinks[p.family].length)return '';const parent=nav.find(([,,fam])=>fam===p.family),items=[...(parent?[[parent[0],parent[1],0]]:[]),...flatLinks(familyLinks[p.family])];return `<nav class="subnav" aria-label="Section navigation"><div class="wrap">${items.map(([label,path,d])=>l(path,label,`${d?'sub ':''}${path===route?'active':''}`.trim())).join('')}</div></nav>`}
     function cards(items,type='service'){return `<div class="card-grid">${items.map(item=>{if(type==='product')return `<article class="service-card product">${img(item.image,item.title)}<div class="card-body"><span class="tag">Product</span><h3>${item.title}</h3><p>${item.intro}</p><div class="card-actions"><a class="text-link" href="#/product/${item.slug}/">View product ${arrow()}</a><button class="btn btn-green add-quote" data-product="${item.slug}" type="button">Add to quote</button></div></div></article>`;const [path,title,desc,pic]=item;return `<article class="service-card">${img(pic,title)}<div class="card-body"><span class="tag">Explore</span><h3>${title}</h3><p>${desc}</p><a class="text-link" href="#${path}">View range ${arrow()}</a></div></article>`}).join('')}</div>`}
@@ -939,9 +929,27 @@
     function areaPage(route,p){const suburbs=['Albion','Alderley','Arana Hills','Ascot','Ashgrove','Aspley','Auchenflower','Bardon','Bridgeman Downs','Brookfield','Bunya','Camp Mountain','Chapel Hill','Clayfield','Enoggera','Everton Hills','Everton Park','Ferny Grove','Ferny Hills','Fortitude Valley','Gaythorne','Grange','Hamilton','Hendra','Herston','Indooroopilly','Kedron','Kelvin Grove','Kenmore','Keperra','Lutwyche','McDowall','Milton','New Farm','Newmarket','Newstead','Nundah','Paddington','Petrie Terrace','Pullenvale','Red Hill','Samford','South Brisbane','St Lucia','Stafford','Stafford Heights','Taringa','The Gap','Toowong','Upper Kedron','Wavell Heights','West End','Wilston','Windsor'];return `<div class="reveal">${pageHero(route,p)}<section class="section"><div class="wrap intro-grid"><div><p class="eyebrow">Local coverage</p><h2>Garage door repairs across Brisbane.</h2><p class="lead">Based in Alderley, our service vehicles attend residential and commercial jobs across Brisbane's northern, western and inner suburbs with free, no-obligation quotes.</p><div class="manual-list" style="margin-top:26px">${suburbs.map(s=>`<div class="manual-link"><span>${s}</span><span class="muted">Serviced</span></div>`).join('')}</div></div><aside class="info-panel"><h3>What we attend</h3><p>New door and gate installation, opener automation, scheduled servicing every 3 to 18 months, spring and cable repairs, door and gate realignment, and remote or receiver replacement.</p><p style="margin-top:16px"><a class="text-link" href="#/garage-door-repairs-servicing/">Servicing and repairs ${arrow()}</a></p></aside></div></section>${ctaBand('Need a local technician? Get a free, no-obligation quote.')}</div>`}
     function partsPage(route,p){const groups=[['/garage-door-openers/accessories/','Door opener accessories','Remotes, wireless keypads, external receivers, safety beams, remote LED lights and battery backups for Merlin openers.','figma/visor-remote.png'],['/gate-openers/accessories/','Gate opener accessories','Merlin myQ IP44/IP66 gate connectivity kits, battery backups, solar kits and 1 mtr sliding gate racking.','figma/gate-control.jpg'],['/resources/manuals/','Manuals and documentation','Manufacturer spec sheets and installation manuals for the operators we supply.','products/imgi_243_cm8002pcbanz.png']];return `<div class="reveal">${pageHero(route,p)}${subnav(route,p)}<section class="section"><div class="wrap"><div class="section-head"><div><h2>Replacement parts and accessories</h2><p>The opener and gate accessory ranges in one place, for anyone replacing a remote, a keypad or a safety beam.</p></div></div>${cards(groups)}</div></section><section class="section section-sand"><div class="wrap intro-grid"><div><p class="eyebrow">Door hardware</p><h2>Springs, cables, tracks and rollers.</h2><p class="lead">Wearing parts are replaced as part of servicing and repairs rather than sold over the counter, because fitting them safely requires the door to be de-tensioned.</p><a class="btn btn-green" href="#/garage-door-repairs-servicing/">Book a service ${arrow()}</a></div><aside class="info-panel"><h3>Identifying a part</h3><p>Send a photo of the operator label or the part itself along with the door type and approximate size. Model numbers are usually printed on the motor housing.</p></aside></div></section>${ctaBand('Need a replacement part? Send us a photo of the label.')}</div>`}
     function notFound(path){return `<section class="section"><div class="wrap"><p class="eyebrow">404</p><h1>That page is not in the approved structure.</h1><p class="lead">The route <code>${path}</code> is not part of this mockup.</p><a class="btn btn-green" href="#/">Return home</a></div></section>`}function bindInteractions(){document.querySelectorAll('.add-quote').forEach(btn=>btn.addEventListener('click',()=>{addToCart(btn.dataset.product);const old=btn.textContent;btn.textContent='Added to quote ✓';setTimeout(()=>btn.textContent=old,1300)}));document.querySelectorAll('.cart-change').forEach(btn=>btn.addEventListener('click',()=>{const cart=getCart(),slug=btn.dataset.product;cart[slug]=Math.max(0,(cart[slug]||0)+Number(btn.dataset.delta));if(!cart[slug])delete cart[slug];saveCart(cart);render()}));document.querySelectorAll('.cart-remove').forEach(btn=>btn.addEventListener('click',()=>{const cart=getCart();delete cart[btn.dataset.product];saveCart(cart);render()}));document.querySelectorAll('#contact-form,#quote-form').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();form.querySelector('.success').style.display='block'}))}
+    function bindHome(){
+      const track=document.querySelector('#hp-testi-track');
+      if(track){
+        let idx=0;const total=hpTestimonials.length,count=document.querySelector('#hp-testi-count');
+        const go=n=>{idx=(n+total)%total;track.style.transform=`translateX(-${idx*100}%)`;if(count)count.textContent=`${idx+1} / ${total}`};
+        document.querySelector('#hp-testi-prev')?.addEventListener('click',()=>go(idx-1));
+        document.querySelector('#hp-testi-next')?.addEventListener('click',()=>go(idx+1));
+      }
+      const sel=document.querySelector('#hp-zone-select'),out=document.querySelector('#hp-zone-suburbs');
+      if(sel&&out){sel.addEventListener('change',()=>{const z=hpZones[Number(sel.value)]||hpZones[0];out.innerHTML=renderZoneCols(z)})}
+      const openBtn=document.querySelector('#hp-help-open'),closeBtn=document.querySelector('#hp-help-close'),card=document.querySelector('#hp-help-card');
+      if(openBtn&&closeBtn&&card){
+        const setHelp=open=>{card.hidden=!open;openBtn.hidden=open;openBtn.setAttribute('aria-expanded',String(open));(open?closeBtn:openBtn).focus({preventScroll:true})};
+        openBtn.addEventListener('click',()=>setHelp(true));
+        closeBtn.addEventListener('click',()=>setHelp(false));
+        card.addEventListener('keydown',e=>{if(e.key==='Escape')setHelp(false)});
+      }
+    }
     function render(){
       const previous=document.querySelector('.range-tabs [aria-current]')?.hash.slice(1);
-      const path=pathNow();renderNav(path);const main=document.querySelector('#main');if(path==='/')main.innerHTML=home();else if(path.startsWith('/product/')){const slug=path.split('/')[2],p=products[slug];if(p){document.title=`${p.title} | Sid's Doors`;main.innerHTML=productPage(slug,p)}else main.innerHTML=notFound(path)}else{const p=routes[path];if(!p)main.innerHTML=notFound(path);else{document.title=`${p.label} | Sid's Doors Brisbane`;if(p.cart)main.innerHTML=cartPage();else if(p.quote)main.innerHTML=quotePage(path,p);else if(p.contact)main.innerHTML=contactPage(path,p);else if(p.about)main.innerHTML=aboutPage(path,p);else if(p.faq)main.innerHTML=faqPage(path,p);else if(p.manuals)main.innerHTML=manualsPage(path,p);else if(p.service)main.innerHTML=servicePage(path,p);else if(p.brandName)main.innerHTML=brandPage(path,p);else if(p.area)main.innerHTML=areaPage(path,p);else if(p.parts)main.innerHTML=partsPage(path,p);else if(p.industry)main.innerHTML=industryPage(path,p);else main.innerHTML=standard(path,p)}}document.querySelector('.main-nav').classList.remove('open');const b=document.querySelector('.menu-toggle');b.setAttribute('aria-expanded','false');b.textContent='☰';document.body.classList.remove('menu-open');window.scrollTo({top:0,behavior:'instant'});updateCount();bindInteractions();bindManuals();
+      const path=pathNow();renderNav(path);const main=document.querySelector('#main');if(path==='/')main.innerHTML=home();else if(path.startsWith('/product/')){const slug=path.split('/')[2],p=products[slug];if(p){document.title=`${p.title} | Sid's Doors`;main.innerHTML=productPage(slug,p)}else main.innerHTML=notFound(path)}else{const p=routes[path];if(!p)main.innerHTML=notFound(path);else{document.title=`${p.label} | Sid's Doors Brisbane`;if(p.cart)main.innerHTML=cartPage();else if(p.quote)main.innerHTML=quotePage(path,p);else if(p.contact)main.innerHTML=contactPage(path,p);else if(p.about)main.innerHTML=aboutPage(path,p);else if(p.faq)main.innerHTML=faqPage(path,p);else if(p.manuals)main.innerHTML=manualsPage(path,p);else if(p.service)main.innerHTML=servicePage(path,p);else if(p.brandName)main.innerHTML=brandPage(path,p);else if(p.area)main.innerHTML=areaPage(path,p);else if(p.parts)main.innerHTML=partsPage(path,p);else if(p.industry)main.innerHTML=industryPage(path,p);else main.innerHTML=standard(path,p)}}document.querySelector('.main-nav').classList.remove('open');const b=document.querySelector('.menu-toggle');b.setAttribute('aria-expanded','false');b.textContent='☰';document.body.classList.remove('menu-open');window.scrollTo({top:0,behavior:'instant'});updateCount();bindInteractions();bindManuals();bindHome();
       const current=main.querySelector('.range-tabs [aria-current]');
       if(current){
         const strip=current.parentElement;
